@@ -1,0 +1,17 @@
+{
+  "name": "developer-cheat-sheets",
+  "private": true,
+  "description": "Printable one-page developer cheat sheets with tested examples: JavaScript, Python, React, MySQL",
+  "homepage": "https://readmedaily.com/cheatsheets/",
+  "license": "SEE LICENSE IN LICENSE",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/check.mjs",
+    "check:live": "node scripts/check-live.mjs",
+    "preview-image": "node scripts/render-preview.mjs"
+  }
+}

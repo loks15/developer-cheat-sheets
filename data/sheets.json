@@ -1,0 +1,46 @@
+{
+  "site": "https://readmedaily.com",
+  "categories": [
+    {
+      "id": "languages",
+      "title": "Programming languages",
+      "summary": "The syntax and built-in tools of a language.",
+      "sheets": [
+        {
+          "slug": "javascript",
+          "title": "JavaScript",
+          "summary": "Variables, strings, arrays, objects, functions, classes and async code."
+        },
+        {
+          "slug": "python",
+          "title": "Python",
+          "summary": "Strings, slicing, f-strings, functions, comprehensions and dictionaries."
+        }
+      ]
+    },
+    {
+      "id": "frameworks-and-runtimes",
+      "title": "Frameworks and runtimes",
+      "summary": "Tools built on top of a language for making apps and servers.",
+      "sheets": [
+        {
+          "slug": "react",
+          "title": "React",
+          "summary": "Components, JSX, state, effects, refs, context, custom Hooks and form actions."
+        }
+      ]
+    },
+    {
+      "id": "databases",
+      "title": "Databases",
+      "summary": "Where the data lives, and the query language that gets it back.",
+      "sheets": [
+        {
+          "slug": "mysql",
+          "title": "MySQL",
+          "summary": "Tables, SELECT, inserts and updates, joins, grouping, window functions and indexes."
+        }
+      ]
+    }
+  ]
+}
