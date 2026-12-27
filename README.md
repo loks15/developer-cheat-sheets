@@ -99,3 +99,4 @@ scripts/                    build and check scripts
 ## Licence
 
 The text and posters are licensed under [CC BY 4.0](LICENSE): share and adapt them freely, with a credit and a link to [readmedaily.com](https://readmedaily.com). The code examples and scripts are under the [MIT licence](LICENSE-CODE).
+# developer-cheat-sheets
